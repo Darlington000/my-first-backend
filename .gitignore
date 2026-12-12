@@ -1,0 +1,7 @@
+.env
+node_modules
+.postman
+postman_collection.json
+postman
+.postman/
+postman/
